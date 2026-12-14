@@ -1,0 +1,1 @@
+{"description":"Tidebreak Tactics — an original turn-based tactics game for the browser, no build step, fully offline.","engines":{"node":">=22.18"},"license":"MIT","name":"tidebreak-tactics","private":true,"scripts":{"handin":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
